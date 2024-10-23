@@ -2,7 +2,7 @@ The `/editreminder` command allows users to edit existing **snitch** or **pearl*
 
 ## Command Structure
 
-`/editreminder`
+`/editreminder [subcommand]`
 
 ### Subcommands:
 
