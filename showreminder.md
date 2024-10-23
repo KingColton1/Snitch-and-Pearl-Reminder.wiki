@@ -2,7 +2,7 @@ The `/showreminder` command allows users to retrieve a specific reminder about a
 
 ## Command Structure
 
-`/showreminder`
+`/showreminder [options]`
 
 ### Options:
 
