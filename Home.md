@@ -21,7 +21,7 @@ To get started, first run `/remindme snitch` or `/remindme pearl` and input requ
 | [/listreminders](https://github.com/KingColton1/Snitch-and-Pearl-Reminder/wiki/listreminders)  | `all`, `pearl`, or `snitch`         | Lists every reminders                                                         |
 | [/showreminder](https://github.com/KingColton1/Snitch-and-Pearl-Reminder/wiki/showreminder)   | -                                   | Shows a specific reminder                                                     |
 | [/editreminder](https://github.com/KingColton1/Snitch-and-Pearl-Reminder/wiki/editreminder)   | `pearl` or `snitch`                 | Modifies parts of the reminder                                                |
-| /removereminder | `all`, `bulk`, `pearl`, or `snitch` | Removes reminder from the bot and database                                    |
+| [/removereminder](https://github.com/KingColton1/Snitch-and-Pearl-Reminder/wiki/removereminder) | `all`, `bulk`, `pearl`, or `snitch` | Removes reminder from the bot and database                                    |
 
 ***
 
