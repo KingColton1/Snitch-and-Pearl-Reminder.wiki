@@ -19,7 +19,7 @@ To get started, first run `/remindme snitch` or `/remindme pearl` and input requ
 | [/remindme](https://github.com/KingColton1/Snitch-and-Pearl-Reminder/wiki/remindme)       | `pearl` or `snitch`                 | Creates a new reminder for a pearl or snitch                                  |
 | [/indexsnitch](https://github.com/KingColton1/Snitch-and-Pearl-Reminder/wiki/indexsnitch)    | -                                   | Indexes every snitch logs in a channel and create new reminders automatically |
 | [/listreminders](https://github.com/KingColton1/Snitch-and-Pearl-Reminder/wiki/listreminders)  | `all`, `pearl`, or `snitch`         | Lists every reminders                                                         |
-| /showreminder   | -                                   | Shows a specific reminder                                                     |
+| [/showreminder](https://github.com/KingColton1/Snitch-and-Pearl-Reminder/wiki/showreminder)   | -                                   | Shows a specific reminder                                                     |
 | /editreminder   | `pearl` or `snitch`                 | Modifies parts of the reminder                                                |
 | /removereminder | `all`, `bulk`, `pearl`, or `snitch` | Removes reminder from the bot and database                                    |
 
