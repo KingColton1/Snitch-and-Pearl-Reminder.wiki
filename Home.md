@@ -16,8 +16,8 @@ To get started, first run `/remindme snitch` or `/remindme pearl` and input requ
 
 | Commands        | Subcommands                         | Action                                                                        |
 | --------------- | ----------------------------------- | ----------------------------------------------------------------------------- |
-| [/remindme](https://github.com/KingColton1/Snitch-and-Pearl-Reminder/wiki/-remindme)       | `pearl` or `snitch`                 | Creates a new reminder for a pearl or snitch                                  |
-| /indexsnitch    | -                                   | Indexes every snitch logs in a channel and create new reminders automatically |
+| [/remindme](https://github.com/KingColton1/Snitch-and-Pearl-Reminder/wiki/remindme)       | `pearl` or `snitch`                 | Creates a new reminder for a pearl or snitch                                  |
+| [/indexsnitch](https://github.com/KingColton1/Snitch-and-Pearl-Reminder/wiki/indexsnitch)    | -                                   | Indexes every snitch logs in a channel and create new reminders automatically |
 | /listreminders  | `all`, `pearl`, or `snitch`         | Lists every reminders                                                         |
 | /showreminder   | -                                   | Shows a specific reminder                                                     |
 | /editreminder   | `pearl` or `snitch`                 | Modifies parts of the reminder                                                |
