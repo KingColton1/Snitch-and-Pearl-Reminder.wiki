@@ -4,7 +4,7 @@ The `/removereminder` command allows users to remove snitch or pearl reminders f
 
 ## Command Structure
 
-`/removereminder [subcommand]`
+`/removereminder [subcommand] [options]`
 
 ### Subcommands:
 
