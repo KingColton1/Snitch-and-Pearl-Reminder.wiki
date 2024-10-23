@@ -1,5 +1,3 @@
-# /remindme Command
-
 **/remindme** is a command used by a user to create a new reminder for a pearl or snitch in a Discord server or the bot's direct messages (DM). This command allows users to set up reminders for important game events, such as when a pearl or snitch is about to expire. The reminders can be sent as DM or posted to a specified channel.
 
 ## Command Structure
