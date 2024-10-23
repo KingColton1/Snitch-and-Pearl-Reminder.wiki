@@ -1,5 +1,3 @@
-# /showreminder Command
-
 The `/showreminder` command allows users to retrieve a specific reminder about a **snitch** or **pearl** they have previously set using the bot. The user can look up reminders by name, and if needed, by the coordinates of a snitch (to distinguish between multiple snitches with the same name).
 
 ## Command Structure
