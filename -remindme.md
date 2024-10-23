@@ -1,0 +1,1 @@
+**/remindme** is a command used by a user that creates a new reminder for a pearl or snitch.
